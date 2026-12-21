@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "headsup_alerts",
+  "version": "${version}",
+  "name": "HeadsUp Alerts",
+  "description": "Warns when your gear is about to break and records where you died. Client-side only, no mixins. / 装備の耐久値警告と死亡地点の表示。",
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.headsup.HeadsUpClient"],
+    "modmenu": ["dev.headsup.ModMenuIntegration"]
+  },
+  "suggests": { "modmenu": "*" },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": ">=1.21 <=1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

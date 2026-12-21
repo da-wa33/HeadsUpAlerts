@@ -1,0 +1,17 @@
+{
+  "headsup_alerts.durability": "⚠ %s is about to break (%s left)",
+  "headsup_alerts.death": "☠ You died at X=%s Y=%s Z=%s (%s)",
+  "headsup_alerts.dimension.overworld": "Overworld",
+  "headsup_alerts.dimension.nether": "Nether",
+  "headsup_alerts.dimension.end": "The End",
+  "headsup_alerts.settings.title": "HeadsUp Alerts Settings",
+  "headsup_alerts.settings.durability": "Durability warning",
+  "headsup_alerts.settings.durability.tooltip": "Tells you when your gear is about to break",
+  "headsup_alerts.settings.threshold": "Warn at: %s%% left",
+  "headsup_alerts.settings.threshold.tooltip": "Share of the maximum durability",
+  "headsup_alerts.settings.sound": "Warning sound",
+  "headsup_alerts.settings.sound.tooltip": "Plays a sound with the durability warning",
+  "headsup_alerts.settings.death": "Death location",
+  "headsup_alerts.settings.death.tooltip": "Shows where you died in your own chat",
+  "headsup_alerts.settings.reset": "Reset to defaults"
+}

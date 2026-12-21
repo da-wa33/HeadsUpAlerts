@@ -1,0 +1,17 @@
+{
+  "headsup_alerts.durability": "⚠ %sが壊れそうです (残り%s)",
+  "headsup_alerts.death": "☠ 死亡地点: X=%s Y=%s Z=%s (%s)",
+  "headsup_alerts.dimension.overworld": "オーバーワールド",
+  "headsup_alerts.dimension.nether": "ネザー",
+  "headsup_alerts.dimension.end": "エンド",
+  "headsup_alerts.settings.title": "HeadsUp Alerts の設定",
+  "headsup_alerts.settings.durability": "耐久値の警告",
+  "headsup_alerts.settings.durability.tooltip": "装備が壊れそうなときに知らせます",
+  "headsup_alerts.settings.threshold": "警告する残り耐久: %s%%",
+  "headsup_alerts.settings.threshold.tooltip": "最大耐久に対する割合です",
+  "headsup_alerts.settings.sound": "警告音",
+  "headsup_alerts.settings.sound.tooltip": "耐久値の警告と一緒に音を鳴らします",
+  "headsup_alerts.settings.death": "死亡地点の表示",
+  "headsup_alerts.settings.death.tooltip": "死亡した座標を自分のチャット欄に表示します",
+  "headsup_alerts.settings.reset": "初期設定に戻す"
+}

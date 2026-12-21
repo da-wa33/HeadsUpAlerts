@@ -1,0 +1,8 @@
+.gradle/
+/build/
+/mc121/build/
+/mc121/build-*/
+/mc26/build/
+/mc26/build-*/
+run/
+*.log

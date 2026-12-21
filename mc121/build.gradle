@@ -1,0 +1,18 @@
+apply plugin: 'net.fabricmc.fabric-loom-remap'
+
+dependencies {
+    minecraft "com.mojang:minecraft:${mc121_version}"
+    mappings loom.officialMojangMappings()
+    modImplementation "net.fabricmc:fabric-loader:${loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${mc121_fabric_api}"
+    modCompileOnly("com.terraformersmc:modmenu:${mc121_modmenu}") { transitive = false }
+}
+
+tasks.withType(JavaCompile).configureEach { options.release = 21 }
+
+apply from: rootProject.file('gametest.gradle')
+
+// -PtestModMenu: ゲーム内テストで Mod Menu 連携も確かめる (ビルド基準の版のみ)
+if (rootProject.hasProperty('testModMenu')) {
+    dependencies { modLocalRuntime "com.terraformersmc:modmenu:${mc121_modmenu}" }
+}

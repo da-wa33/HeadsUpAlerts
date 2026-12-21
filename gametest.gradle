@@ -1,0 +1,12 @@
+// ゲーム内自動テスト (-Pgametest を付けたときだけ有効。配布jarには含まれない)
+if (rootProject.hasProperty('gametest')) {
+    fabricApi.configureTests {
+        createSourceSet = true
+        modId = 'headsup_alerts_test'
+        enableGameTests = false
+        enableClientGameTests = true
+        eula = false
+    }
+    sourceSets.gametest.java.srcDir rootProject.file('common/src/gametest/java')
+    sourceSets.gametest.resources.srcDir rootProject.file('common/src/gametest/resources')
+}

@@ -1,0 +1,35 @@
+plugins {
+    id 'net.fabricmc.fabric-loom' version "${loom_version}" apply false
+    id 'net.fabricmc.fabric-loom-remap' version "${loom_version}" apply false
+}
+
+subprojects {
+    apply plugin: 'java'
+
+    repositories {
+        maven { url = 'https://maven.terraformersmc.com/releases/' }
+    }
+
+    version = "${rootProject.mod_version}+mc${name == 'mc121' ? '1.21.x' : '26.x'}"
+    base.archivesName = 'headsup-alerts'
+
+    // 別のMinecraftバージョンでの互換確認用: -PbuildSuffix=xxx で出力先を分ける
+    if (rootProject.hasProperty('buildSuffix')) {
+        layout.buildDirectory = file("build-${rootProject.buildSuffix}")
+    }
+
+    sourceSets.main.java.srcDir rootProject.file('common/src/main/java')
+    sourceSets.main.resources.srcDir rootProject.file('common/src/main/resources')
+
+    tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+
+    processResources {
+        def v = project.version
+        inputs.property 'version', v
+        filesMatching('fabric.mod.json') { expand 'version': v }
+    }
+
+    jar {
+        from(rootProject.file('LICENSE'))
+    }
+}
